@@ -1,41 +1,187 @@
+
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula 1</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>meu-portfolio-web</h1>
-    <p> Meu nome é Stives, tenho 19 anos e moro no Paranoá</p> 
-    
-    <div>
-        <ul type = "circle">
-            <li>Café</li>
-            <li>Chá</li>
-            <li>Coca Cola</li>
-        </ul>
 
-        <ul>
-            <li>Café</li>
-            <li>Chá</li>
-            <li>Coca Cola</li>
-        </ul>
-    </div>
-        <ol>
-            <li>Café</li>
-            <li>Chá</li>
-            <li>Coca Cola</li>
-        </ol>
+    <h1>Escola Virtual</h1>
+    <h2>Formulário de Pré-Matrícula</h2>
+  
+    <form action="" method="post">
+  
+      <fieldset>
+        <legend><strong>Dados Pessoais</strong></legend>
+  
+        <div class="campo-grupo">
+          <div class="campo">
+            <label for="nome_aluno">Nome do Aluno</label>
+            <input type="text" id="nome_aluno" name="nome_aluno" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email">
+          </div>
+        </div>
+  
+        <div class="campo-grupo">
+          <div class="campo">
+            <label for="nome_mae">Nome da Mãe</label>
+            <input type="text" id="nome_mae" name="nome_mae">
+          </div>
+          <div class="campo">
+            <label for="nome_pai">Nome do Pai</label>
+            <input type="text" id="nome_pai" name="nome_pai">
+          </div>
+        </div>
+  
+        <div class="campo-grupo">
+          <div class="campo">
+            <label for="nascimento">Nascimento</label>
+            <input type="date" id="nascimento" name="nascimento">
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" name="telefone" maxlength="15" placeholder="(61) 9 9999-9999">
+          </div>
+        </div>
 
-        <ol type = "I">
-            <li>Café</li>
-            <li>Chá</li>
-            <li>Coca Cola</li>
+        <div class="campo-grupo">
+          <div class="campo">
+            <label for="CPF">CPF</label> 
+            <input type="text" id="CPF" name="CPF" maxlength="15" placeholder="000.000.000-00">
+          </div>
+          <div class="campo">
+            <label for="CEP">CEP</label>
+            <input type="text" id="CEP" name="CEP" maxlength="15" placeholder="00000-000">
+          </div>
+        </div>
+      </fieldset>
 
-        </ol>
-    <div>
+      <fieldset>
+        <legend><strong>Endereço</strong></legend>
+  
+        <div class="campo-grupo">
+          <div class="campo">
+            <label for="logradouro">Logradouro</label>
+            <input type="text" id="logradouro" name="logradouro" readonly>
+          </div>
+          <div class="campo">
+            <label for="numero">Número</label>
+            <input type="text" id="numero" name="numero" required placeholder="Ex: 123">
+          </div>
+        </div>
+  
+        <div class="campo-grupo">
+          <div class="campo">
+            <label for="complemento">complemento</label>
+            <input type="text" id="complemento" name="complemento" required placeholder="Apto, Bloco...">
+          </div>
+          <div class="campo">
+            <label for="bairro">Bairro</label>
+            <input type="text" id="bairro" name="bairro" readonly>
+          </div>
+        </div>
+  
+        <div class="campo-grupo" id="grupo3">
+          <div class="campo">
+            <label for="Cidade">Cidade</label>
+            <input type="text" id="cidade" name="cidade" readonly>
+          </div>
+          <div class="campo">
+            <label for="Estado">Estado</label>
+            <input type="text" id="Estado" name="Estado" maxlength="15" readonly>
+          </div>
+          <div class="campo">
+            <label for="codigo_ibge">Código IBGE</label> 
+            <input type="text" id="codigo_ibge" name="codigo_ibge" maxlength="15" readonly>
+          </div>
+        </div>
+      </fieldset>
+  
+      <fieldset>
+        <legend><strong>Informações de Matrícula</strong></legend>
+  
+        <table>
+          <tr valign="top">
+            <td>
+              <strong>Série</strong>
+              <select id="serie" name="serie">
+                <option value="pre-escolar">Pré-escolar</option>
+                <option value="1ano">1º ano</option>
+                <option value="2ano">2º ano</option>
+                <option value="3ano">3º ano</option>
+                <option value="4ano">4º ano</option>
+                <option value="5ano">5º ano</option>
+              </select>
 
-    </div>
-</body>
-</html> 
+              <div id="bloco-segunda-lingua">
+                <p>Segunda Lingua</p>
+                <div class="opcao-lingua">
+                  <input type="radio" id="lingua_ingles" name="segunda-lingua" value="ingles">
+                  <span class="flag">us</span>
+                  <label for="lingua_ingles">Inglês</label>
+                </div>
+                <div class="opcao-lingua">
+                  <input type="radio" id="lingua_espanhol" name="segunda-lingua" value="espanhol">
+                  <span class="flag">es</span>
+                  <label for="lingua_espanhol">Espanhol</label>
+                </div>
+
+              </div>
+            </td>
+  
+            <td>
+              <strong>Turno</strong>
+              <input type="radio" name="turno" id="manha" value="manha">
+              <label for="manha">Manhã</label><br>
+              <input type="radio" name="turno" id="tarde" value="tarde">
+              <label for="tarde">Tarde</label>
+
+              <div id="bloco-telefone-tarde">
+                <p>📞 Telefone de Contato para o Turno da Tarde</p>
+                <input type="text" id="telefone_tarde" name="telefone_tarde"
+                  placeholder="(61) 9 9999-9999">
+              </div>
+            </td>
+  
+            <td>
+              <strong>Atividades Extracurriculares</strong>
+              <input type="checkbox" name="atividades" id="informatica" value="informatica">
+              <label for="informatica">Informática</label><br>
+  
+              <input type="checkbox" name="atividades" id="musica" value="musica">
+              <label for="musica">Música</label><br>
+  
+              <input type="checkbox" name="atividades" id="balet" value="balet">
+              <label for="balet">Balet</label><br>
+  
+              <input type="checkbox" name="atividades" id="pintura" value="pintura">
+              <label for="pintura">Pintura</label><br>
+  
+              <input type="checkbox" name="atividades" id="judo" value="judo">
+              <label for="judo">Judô</label><br>
+  
+              <input type="checkbox" name="atividades" id="futebol" value="futebol">
+              <label for="futebol">Futebol</label>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      
+      </fieldset>
+  
+      <div class="botoes">
+        <input type="submit" value="Enviar Formulário">
+        <input type="reset" value="Limpar Campos">
+      </div>
+  
+    </form>
+  <script src="script.js"></script>
+  </body>
+</html>
